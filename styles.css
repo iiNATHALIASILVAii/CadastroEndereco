@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg: #f0f2f5;
+    --text: #121212;
+    --card-bg: #ffffff;
+    --input-bg: #ffffff;
+    --input-border: #cfcfcf;
+    --button-bg: #1e7df2;
+    --button-hover: #1769cc;
+}
+
+body.dark-mode {
+    --bg: #121212;
+    --text: #f5f5f5;
+    --card-bg: #1e1e1e;
+    --input-bg: #2d2d2d;
+    --input-border: #444444;
+    --button-bg: #3a86ff;
+    --button-hover: #4a96ff;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 20px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#botaoTema {
+    position: absolute; 
+    top: 15px;
+    right: 15px;
+    padding: 8px;
+    cursor: pointer;
+    border: none;
+    border-radius: 50%;
+    background: var(--bg);
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.container {
+    position: relative;
+    background-color: var(--card-bg);
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 22px;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.field {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    background-color: var(--input-bg);
+    color: var(--text);
+    border: 1px solid var(--input-border);
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: var(--button-bg);
+}
+
+button[type="submit"] {
+    padding: 14px;
+    background-color: var(--button-bg);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--button-hover);
+}
+
+#btnLimpar {
+    background-color: transparent;
+    color: #666;
+    border: 1px solid #ccc;
+    margin-left: 10px; 
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+#btnLimpar:hover {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.loading-msg {
+    font-size: 12px;
+    color: var(--button-bg);
+    margin-top: -12px;
+    margin-bottom: 10px;
+    display: none;
+}
